@@ -2,7 +2,10 @@ html{
     background-color: #D5E1EF
 }
 
-
+img{
+    max-height: 300px;
+    max-width: 300px;
+}
 
 .ShrinaththePro{
     padding-bottom: 150px;
@@ -15,14 +18,14 @@ html{
     display:block;
     margin-left: auto;
     margin-right: auto;
-    margin-top: auto;
+    margin-top: 150px;
     margin-bottom: auto;
 
-    max-height: 600px;
-    max-width: 606px;
+    max-height: 300px;
+    max-width: 300px;
 
     text-align: center;
     border-radius: 20px;
-    font-family: sans-serif;
+    font-family: cursive;
 }
 
